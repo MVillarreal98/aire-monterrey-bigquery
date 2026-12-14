@@ -13,18 +13,23 @@ herramientas de IA (ver [Cómo se construyó](#cómo-se-construyó)).
 ## Preguntas de negocio
 
 1. **PM2.5 y ozono:** ¿mejoró la calidad del aire de Monterrey entre 2015 y 2024?
-Entre 2015 y 2024, Monterrey mostró avances en la reducción de partículas finas, pero no una mejora generalizada de la calidad del aire. Aunque el promedio de PM2.5 disminuyó un 20%, el ozono aumentó un 29.2%.
-Al comparar seis estaciones que estuvieron presentes durante el periodo, la reducción de PM2.5 fue menor, del 14.1%. Esto sugiere que parte de la mejora observada puede estar relacionada con los cambios en las estaciones que reportaron información.
-En conclusión, hay señales de progreso en un contaminante, pero el ozono sigue siendo un problema que merece atención.
+   Comparamos la media anual de PM2.5 y de ozono de ambos años con la red completa y con
+   un panel fijo de las estaciones que midieron en los dos años, para separar el cambio
+   del aire del cambio en las estaciones que reportan.
 
-3. **¿Qué estación respira peor?** San Pedro vs Apodaca vs Centro, y el ranking completo.
-El nivel de contaminación no es igual en toda el área metropolitana. Para identificar qué estación presenta las peores condiciones, comparamos las concentraciones registradas en San Pedro, Apodaca, Centro y el resto de las estaciones.
-El ranking permite detectar dónde se registran mayores concentraciones de contaminantes, pero una estación con valores elevados no significa necesariamente que todo el municipio tenga la misma calidad del aire.
+2. **¿Qué estación respira peor?** San Pedro vs Apodaca vs Centro, y el ranking completo.
+   El nivel de contaminación no es igual en toda el área metropolitana. Para identificar
+   qué estación presenta las peores condiciones, comparamos las concentraciones registradas
+   en San Pedro, Apodaca, Centro y el resto de las estaciones. El ranking permite detectar
+   dónde se registran mayores concentraciones, pero una estación con valores elevados no
+   significa necesariamente que todo el municipio tenga la misma calidad del aire.
 
 3. **Días de contingencia:** serie anual de días sobre norma y mapa de las estaciones.
-Analizamos la evolución anual de los días en los que las mediciones superaron los límites establecidos para los contaminantes estudiados. La serie permite observar si los episodios de contaminación se han vuelto más o menos frecuentes y qué estaciones registran más superaciones.
-
-El mapa ayuda a identificar las zonas donde se concentran estos episodios y facilita comparar los patrones entre estaciones.
+   Analizamos la evolución anual de los días en los que las mediciones superaron los
+   límites establecidos para los contaminantes estudiados. La serie permite observar si
+   los episodios de contaminación se han vuelto más o menos frecuentes y qué estaciones
+   registran más superaciones. El mapa ayuda a identificar las zonas donde se concentran
+   estos episodios y facilita comparar los patrones entre estaciones.
 
 ## Respuestas cortas (con sus límites)
 
@@ -34,7 +39,8 @@ El mapa ayuda a identificar las zonas donde se concentran estos episodios y faci
    parte de ese −20 % se debe a la composición de la red. Con un panel fijo de 6 estaciones
    con 183 días o más medidos en ambos años, el cambio es −14.1 % (25.7 → 22.1, query 2D).
    El O3 pasa de 21.6 a 27.9 ppb (+29.2 %, query 2C, sin redondeo intermedio); con panel
-   fijo de 8 estaciones, +36.8 %. Detalles en
+   fijo de 8 estaciones, +36.8 %. En resumen: hay avance en partículas finas, pero no una
+   mejora general del aire, porque el ozono empeoró. Detalles en
    [`docs/resultados_2015_2024.md`](docs/resultados_2015_2024.md).
 2. **Apodaca (NE2) 24.5 µg/m³, 3.ª de 14; Centro/Obispado (CE) 23.4, 4.ª; San Pedro (SO2) 18.6,
    10.ª** (media de PM2.5 en 2015-2024). La más alta es Juárez (SE2) con 26.0, pero tiene
